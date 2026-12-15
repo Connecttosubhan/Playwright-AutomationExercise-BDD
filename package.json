@@ -1,0 +1,28 @@
+{
+  "name": "playwright-automationexercise-bdd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Connecttosubhan/Playwright-AutomationExercise-BDD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Connecttosubhan/Playwright-AutomationExercise-BDD/issues"
+  },
+  "homepage": "https://github.com/Connecttosubhan/Playwright-AutomationExercise-BDD#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
