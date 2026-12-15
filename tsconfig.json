@@ -3,9 +3,11 @@
     "target": "ES2022",
     "module": "ESNext",
     "moduleResolution": "bundler",
+    "types": ["node"],
     "verbatimModuleSyntax": false,
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true
-  }
+  },
+  "include": ["steps/**/*.ts", "pages/**/*.ts", "playwright.config.ts"]
 }
