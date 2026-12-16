@@ -1,5 +1,5 @@
 {
   "playwrightBdd.configPath": "playwright.config.ts",
   "playwrightBdd.featureFolder": "features",
-  "playwrightBdd.stepsFolder": "steps"
+  "playwrightBdd.stepsFolder": "playwright-report/trace"
 }

@@ -10,8 +10,8 @@ export class LoginPage {
   }
 
   async goto() {
-    await this.page.goto('https://playwright.dev');
-  }
+    await this.page.goto('https://playwright.dev/');
+}
 
   async verifyTitle(expected: string) {
     await expect(this.page).toHaveTitle(new RegExp(expected));
