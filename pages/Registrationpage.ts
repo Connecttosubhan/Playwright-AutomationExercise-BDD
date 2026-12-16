@@ -22,4 +22,15 @@ export class RegistrationPage {
     await this.page.fill('input[name="email"][data-qa="signup-email"]', email);
     //await this.page.click('button[type="submit"][data-qa="signup-button"]');
   }
+  async validateSignupURL(){
+    await expect(this.page).toHaveURL(/.*signup/)
+  }
+
+  async errorMessageValidate(msg : string){
+    await expect(this.page.locator("form[action='/signup'] p")).toHaveText(msg)
+  }
+
+  async clickingOnRegistartionSubmit(){
+    await this.page.click('button[type="submit"][data-qa="signup-button"]');
+  }
 }

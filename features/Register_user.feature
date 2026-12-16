@@ -8,6 +8,12 @@ Feature: Register User
         When I fill in the registration form with valid details
         And I submit the registration form
         Then I should land on a sign up page
+
+    Scenario: Failed registration due to giving already existing mail id
+        Given I am on the registration page
+        When I fill in the registration form with Existing mail id
+        And I submit the registration form
+        Then I should show an Error Message "Email Address already exist!"
     
     #Scenario: Registration with missing information
         #Given I am on the registration page
